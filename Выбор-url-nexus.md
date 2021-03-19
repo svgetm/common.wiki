@@ -35,6 +35,6 @@
 
 Исключить враппер из индекса - `git update-index --assume-unchanged ./gradle/wrapper/gradle-wrapper.properties`
 
-После этого мы можем уже менять адрес Нексуса на нужный нам `urlNexus = http://185.156.1.16:8010/repository/cuba-group/`, и изменения не будут зафиксированы гитом.  
+После этого мы можем уже менять адрес Нексуса на нужный нам `urlNexus = http://x.x.x.x:1010/repository/cuba-group/`, и изменения не будут зафиксированы гитом.  
 
 P.S. переменную `def repoUse` не трогаем, она нам нужна для переключения репозитория на svnoda. 
