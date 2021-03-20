@@ -16,5 +16,5 @@
 
 ----
 Возможно возникновение проблемы:
-![](http://185.156.1.16:3033/thw/common/-/wikis/uploads/c5f3dc8778e4f2294cb299a45f7634bd/image.png)
+![](https://sun9-24.userapi.com/impg/4uPJDmphqIGUkl01Sb6Z_cZ_1rwam9ST4Lh7Cw/qF0wr89XxUI.jpg?size=1114x220&quality=96&sign=4a8d41c1156f9c2f3515f5fee391b637&type=album)
 Такое сообщение возникает, если ОС не может записывать данные в папку, указанную в переменной `GRADLE_USER_HOME`
