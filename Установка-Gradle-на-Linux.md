@@ -1,6 +1,6 @@
 Примеры приведены для ОС семейства `Debian/Ubuntu`.
 
-1. Скачать на целевую машину [архив с Gradle](http://sv-noda.risde.ru:8011/repository/file-store/dev/java/gradle/gradle-4.3.1-all.zip) `wget http://sv-noda.risde.ru:8011/repository/file-store/dev/java/gradle/gradle-4.3.1-all.zip`;
+1. Скачать на целевую машину [архив с Gradle](https://gradle.org/releases/) `sdk install gradle 6.8.3`;
 2. Создать рабочую папку инструментария `sudo mkdir /usr/lib/gradle/`;
 3. Распаковать архив в созданную папку `sudo unzip -oqq gradle-4.3.1-all.zip -d /usr/lib/gradle/`;
 4. Добавить переменные окружения `sudo nano /etc/profile.d/gradlenv.sh`:
