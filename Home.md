@@ -2,8 +2,8 @@
   * [Установка Gradle на Linux](https://github.com/svgetm/common/wiki/Установка-Gradle-на-Linux)
   * [Установка Oracle JDK на Linux](https://github.com/svgetm/common/wiki/Установка-Oracle-JDK-на-Linux)
   * [Разворачивание приложения на хосте](https://github.com/svgetm/common/wiki/Разворачивание-приложения-на-хосте)
-* Технические знания
   * [Выбор url nexus](https://github.com/svgetm/common/wiki/Выбор-url-nexus)
+* Технические знания
   * [Метод соединений листов по ключам](https://github.com/svgetm/common/wiki/Метод-соединений-листов-по-ключам.)
   * [Ошибка SAX parser](https://github.com/svgetm/common/wiki/Ошибка-SAX-parser)
   * [Поиск пользователей по ролям cuba](https://github.com/svgetm/common/wiki/Поиск-пользователей-по-ролям---cuba)
