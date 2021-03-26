@@ -2,6 +2,7 @@
   * [Установка Gradle на Linux](https://github.com/svgetm/common/wiki/Установка-Gradle-на-Linux)
   * [Установка Oracle JDK на Linux](https://github.com/svgetm/common/wiki/Установка-Oracle-JDK-на-Linux)
   * [Разворачивание приложения на хосте](https://github.com/svgetm/common/wiki/Разворачивание-приложения-на-хосте)
+  * [Создание docker image](https://github.com/svgetm/common/wiki/Создание-docker-image)
   * [Выбор url nexus](https://github.com/svgetm/common/wiki/Выбор-url-nexus)
 * Технические знания
   * [Метод соединений листов по ключам](https://github.com/svgetm/common/wiki/Метод-соединений-листов-по-ключам.)
