@@ -10,15 +10,16 @@
 
 2. Скачиваем два образа из dockerhub
 
-3. Запускаем докер, в терминале переходим в папку куда скачали эти два образа и пишем 
+3. Запускаем докер, в терминале переходим в папку куда скачали эти два образа и пишем:
+
+- `docker load -i .\liberica-openjdk-alpine.tar.gz`
+- `docker load -i .\pstgres9.6.tar.gz`
+
 
 # *Важно*:
 Необходимо включить данный пункт.
 
 ![](https://sun1-91.userapi.com/impg/TKw3GjsR1_rtIwGv-AcvevaKQ4-UTpZWQ4pbkw/qX2CtxrqEAY.jpg?size=1244x724&quality=96&sign=7a8c55a005fc611ddf61ff9624eebf8a&type=album)
-
-- `docker load -i .\liberica-openjdk-alpine.tar.gz`
-- `docker load -i .\pstgres9.6.tar.gz`
 
 4. Следующим шагом клонируем проект с ГЛ `git clone http://address.com/users/project.git`
 5. Переходим в папку с проектом `cd */project/`
