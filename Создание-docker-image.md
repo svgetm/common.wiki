@@ -1,4 +1,4 @@
-1. Добавляем плагин для создания образов `import com.bmuschko.gradle.docker.tasks.image.*`
+1. Добавляем плагин для создания образов в build.gradle `import com.bmuschko.gradle.docker.tasks.image.*`
 2. Создаем в корне папку `docker`
 3. В корне этой папке создаем `Dockerfile`
 
@@ -8,7 +8,7 @@ COPY . /opt/nameProject
 CMD java -Dspring.profiles.active=docker -jar /opt/nameProject/app.jar
 ```
 
-4. Создаем две таски в build gradle:
+4. Создаем две таски в build.gradle:
 
 ```
 task copyFatJar(type: Copy) {
