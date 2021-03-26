@@ -20,7 +20,7 @@ task copyFatJar(type: Copy) {
 task buildDockerImage(type: DockerBuildImage) {
     dependsOn copyUberJar
     inputDir = file('docker')
-    images.add('cmec:latest')
+    images.add('app:latest')
 }
 ```
 
@@ -32,7 +32,7 @@ services:
   postgres:
     image: postgres:9.6
     environment:
-      - POSTGRES_DB=cmec7
+      - POSTGRES_DB=nameDb
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
 #    volumes:
@@ -40,7 +40,7 @@ services:
   web:
     depends_on:
       - postgres
-    image: cmec:latest
+    image: app:latest
     build: docker/
     ports:
     - 8098:8098
