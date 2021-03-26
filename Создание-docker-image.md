@@ -24,7 +24,7 @@ task buildDockerImage(type: DockerBuildImage) {
 }
 ```
 
-5. Ну и добавляем `docker-compose.yml` для того, что бы поднять app сразу с БД:
+5. Ну и добавляем `docker-compose.yml` в корень проекта для того, что бы поднять app сразу с БД:
 ```
 version: '1'
 
