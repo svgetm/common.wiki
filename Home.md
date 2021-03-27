@@ -9,3 +9,4 @@
   * [Метод соединений листов по ключам](https://github.com/svgetm/common/wiki/Метод-соединений-листов-по-ключам.)
   * [Ошибка SAX parser](https://github.com/svgetm/common/wiki/Ошибка-SAX-parser)
   * [Поиск пользователей по ролям cuba](https://github.com/svgetm/common/wiki/Поиск-пользователей-по-ролям---cuba)
+  * [Цветной текст в консоль](https://github.com/svgetm/common/wiki/Цветной-текст-в-консоль)
