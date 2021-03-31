@@ -6,7 +6,6 @@
   * [Разворачивание приложения в docker](https://github.com/svgetm/common/wiki/Разворачивание-приложения-в-docker)
   * [Выбор url nexus](https://github.com/svgetm/common/wiki/Выбор-url-nexus)
   * [Установка RabbitMQ на astra linux](https://github.com/svgetm/common/wiki/Установка-RabbitMQ-на-astra-linux)
-  * [Установка Oracle JDK на Linux](https://github.com/svgetm/common/wiki/Установка-RabbitMQ-на-astra-linux)
 * Технические знания
   * [Метод соединений листов по ключам](https://github.com/svgetm/common/wiki/Метод-соединений-листов-по-ключам.)
   * [Ошибка SAX parser](https://github.com/svgetm/common/wiki/Ошибка-SAX-parser)
