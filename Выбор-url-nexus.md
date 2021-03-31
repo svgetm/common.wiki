@@ -5,18 +5,18 @@
 ```
     repositories {
 
-        def repoUse = 'svnoda-not'
+        def repoUse = 'local-not'
 
-        if (repoUse == 'svnoda'){
+        if (repoUse == 'local'){
             maven {
-                url addressProperties.get('svnodaUrlNexus')
+                url addressProperties.get('localUrlNexus')
             }
         }else {
             maven {
                 url addressProperties.get('urlNexus')
                 credentials {
-                    username(rootProject.hasProperty('repoUser') ? rootProject['repoUser'] : 'maven')
-                    password(rootProject.hasProperty('repoPass') ? rootProject['repoPass'] : 'm@v3Nu539p@ssw0rd')
+                    username(rootProject.hasProperty('repoUser') ? rootProject['repoUser'] : 'login')
+                    password(rootProject.hasProperty('repoPass') ? rootProject['repoPass'] : 'password')
                 }
             }
         }
@@ -37,4 +37,4 @@
 
 После этого мы можем уже менять адрес Нексуса на нужный нам `urlNexus = http://x.x.x.x:1010/repository/cuba-group/`, и изменения не будут зафиксированы гитом.  
 
-P.S. переменную `def repoUse` не трогаем, она нам нужна для переключения репозитория на svnoda. 
+P.S. переменную `def repoUse` не трогаем, она нам нужна для переключения репозитория на local. 
