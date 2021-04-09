@@ -1,3 +1,5 @@
+* Common
+  * [Lazy java convetions](https://github.com/svgetm/common/wiki/Lazy-java-convetions)
 * DevOps
   * [Установка Gradle на Linux](https://github.com/svgetm/common/wiki/Установка-Gradle-на-Linux)
   * [Установка Oracle JDK на Linux](https://github.com/svgetm/common/wiki/Установка-Oracle-JDK-на-Linux)
