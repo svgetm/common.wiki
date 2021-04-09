@@ -1,4 +1,4 @@
-# Практики написания кода для проектов центра 68
+# Практики написания кода
 "Always code as if the person who ends up maintaining your code
 is a violent psychopath who knows where you live." (С) Martin Golding
 
