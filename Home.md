@@ -16,4 +16,7 @@
 * Настройки uPort 1150
   * [Установка uPort 1150 на linux](https://github.com/svgetm/common/wiki/Установка-uPort-1150-на-linux)
   * [Настройка uPort 1150 под windows](https://github.com/svgetm/common/wiki/Настройка-uPort-1150-под-windows)
+* Frontend
+  * [Убрать водяной знак в amCharts](https://github.com/svgetm/common/wiki/Убрать-водяной-знак-в-amCharts)
+
  
