@@ -15,5 +15,5 @@
   * [Цветной текст в консоль](https://github.com/svgetm/common/wiki/Цветной-текст-в-консоль)
 * Настройки uPort 1150
   * [Установка uPort 1150 на linux](https://github.com/svgetm/common/wiki/Установка-uPort-1150-на-linux)
-  * [Метод соединений листов по ключам](https://github.com/svgetm/common/wiki/Метод-соединений-листов-по-ключам.)
+  * [Настройка uPort 1150 под windows](https://github.com/svgetm/common/wiki/Настройка-uPort-1150-под-windows)
  
