@@ -1,5 +1,5 @@
 Примеры приведены для ОС семейства `Debian/Ubuntu`.
-1. Скачать на целевую машину [архив с JDK](http://sv-noda.risde.ru:8011/repository/file-store/dev/java/jdk/jdk-8u221-linux-x64.tar.gz); `wget http://sv-noda.risde.ru:8011/repository/file-store/dev/java/jdk/jdk-8u221-linux-x64.tar.gz`
+1. Скачать на целевую машину архив с JDK - проверено с `jdk-8u221`
 2. Создать рабочую папку инструментария `sudo mkdir /usr/lib/jvm/`;
 3. Распаковать архив в созданную папку `sudo tar -zxvf jdk-8u221-linux-x64.tar.gz -C /usr/lib/jvm/`;
 4. Добавить исполняемыйй файл к спискам обновлений менеджера пакетов `sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.8.0_221/bin/java 3`;
