@@ -1,5 +1,6 @@
 * Common
   * [Lazy java convetions](https://github.com/svgetm/common/wiki/Lazy-java-convetions)
+  * [List all liquibase sql types](https://github.com/svgetm/common/wiki/List-all-liquibase-sql-types)
 * DevOps
   * [Установка Gradle на Linux](https://github.com/svgetm/common/wiki/Установка-Gradle-на-Linux)
   * [Установка Oracle JDK на Linux](https://github.com/svgetm/common/wiki/Установка-Oracle-JDK-на-Linux)
