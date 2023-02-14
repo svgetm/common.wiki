@@ -1,3 +1,4 @@
+```
 List<CompletableFuture<Object>> done;
 
 futureAllOf(done).get(); // Лист готовый
@@ -12,3 +13,4 @@ private static <T> CompletableFuture<List<T>> futureAllOf(List<CompletableFuture
                                         .map(CompletableFuture::join)
                                         .collect(Collectors.toList()))));
     }
+```
