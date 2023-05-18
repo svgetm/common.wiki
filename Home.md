@@ -17,6 +17,7 @@
   * [Цветной текст в консоль](https://github.com/svgetm/common/wiki/Цветной-текст-в-консоль)
   * [Генератор случайных символов](https://github.com/svgetm/common/wiki/Генератор-случайных-символов-7-штук)
   * [CompletableFuture List](https://github.com/svgetm/common/wiki/CompletableFuture-List)
+  * [Jooq codegen gradle](https://github.com/svgetm/common/wiki/Jooq-Codegen-Gradle)
 * Настройки uPort 1150
   * [Установка uPort 1150 на linux](https://github.com/svgetm/common/wiki/Установка-uPort-1150-на-linux)
   * [Настройка uPort 1150 под windows](https://github.com/svgetm/common/wiki/Настройка-uPort-1150-под-windows)
