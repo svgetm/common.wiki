@@ -26,10 +26,10 @@ ext.db = [
         url: 'jdbc:postgresql://localhost:5432/postgres',
         user: 'postgres',
         password: 'postgres',
-        schema: 'ozp_card_registry',
+        schema: 'schema_name',
         driver: 'org.postgresql.Driver',
         jooqDbImpl: 'org.jooq.meta.postgres.PostgresDatabase',
-        packageName: 'ru.otr.registry.dao'
+        packageName: 'ru.you.name.dao'
 ]
 
 ext.genpath = new File("${projectDir}/src/main/java/ru/otr/registry/dao/jooq")
