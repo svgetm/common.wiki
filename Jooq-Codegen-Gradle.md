@@ -1,3 +1,9 @@
+import org.jooq.codegen.GenerationTool
+import org.jooq.meta.jaxb.Database
+import org.jooq.meta.jaxb.Generator
+import org.jooq.meta.jaxb.Jdbc
+import org.jooq.meta.jaxb.Target
+
 ```
 buildscript {
     dependencies {
@@ -16,56 +22,49 @@ dependencies {
 
 }
 
-import org.jooq.codegen.GenerationTool
-import org.jooq.meta.jaxb.Database
-import org.jooq.meta.jaxb.Generator
-import org.jooq.meta.jaxb.Jdbc
-import org.jooq.meta.jaxb.Target
-
 ext.db = [
         url: 'jdbc:postgresql://localhost:5432/postgres',
         user: 'postgres',
         password: 'postgres',
-        schema: 'schema_name',
+        schema: 'ozp_card_registry',
         driver: 'org.postgresql.Driver',
         jooqDbImpl: 'org.jooq.meta.postgres.PostgresDatabase',
-        packageName: 'ru.you.name.dao'
+        packageName: 'jooq',
+        skip: true
 ]
 
-ext.genpath = new File("${projectDir}/src/main/java/ru/otr/registry/dao/jooq")
-
-
+ext.genpath = new File("${projectDir}/dao/src/main/java/ru/otr/registry/dao")
 
 sourceSets.main.java.srcDirs += genpath.toString()
 
 task generateCode() {
-    if (!genpath.exists()) {
-        genpath.mkdirs()
+
+    onlyIf { !db.skip }
+
+    doLast {
+        if (!genpath.exists()) { genpath.mkdirs() }
+
+        org.jooq.meta.jaxb.Configuration configuration = new
+                org.jooq.meta.jaxb.Configuration()
+                .withJdbc(new Jdbc()
+                        .withDriver(db.driver)
+                        .withUrl(db.url)
+                        .withUser(db.user)
+                        .withPassword(db.password)
+                )
+                .withGenerator(new Generator()
+                        .withDatabase(new Database()
+                                .withName(db.jooqDbImpl)
+                                .withExcludes("databasechangelog|databasechangeloglock|flyway_schema_history|shedlock")
+                                .withInputSchema(db.schema)
+                        )
+                        .withTarget(new Target()
+                                .withPackageName(db.packageName)
+                                .withDirectory(genpath.toString())
+                        )
+                )
+        GenerationTool.generate(configuration)
     }
-
-    org.jooq.meta.jaxb.Configuration configuration = new
-    org.jooq.meta.jaxb.Configuration()
-            .withJdbc(new Jdbc()
-                    .withDriver(db.driver)
-                    .withUrl(db.url)
-                    .withUser(db.user)
-                    .withPassword(db.password)
-            )
-            .withGenerator(new Generator()
-                    .withDatabase(new Database()
-                            .withName(db.jooqDbImpl)
-                            .withIncludes("document|demand_document")
-                            .withExcludes("")
-                            .withInputSchema(db.schema)
-                    )
-                    .withTarget(new Target()
-                            .withPackageName(db.packageName)
-                            .withDirectory(genpath.toString())
-                    )
-            );
-
-    GenerationTool.generate(configuration);
-
 }
 
 task deleteGeneratedCode(type: Delete) {
