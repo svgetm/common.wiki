@@ -35,8 +35,6 @@ ext.db = [
 
 ext.genpath = new File("${projectDir}/dao/src/main/java/ru/otr/registry/dao")
 
-sourceSets.main.java.srcDirs += genpath.toString()
-
 task generateCode() {
 
     onlyIf { !db.skip }
